@@ -116,23 +116,25 @@
 76. N-Queens Problem
 77. 3 Sum
 
-### 26/11/2026
+### 27/11/2026
 
 78. Automatic Music Player
 79. Custom DS with O(1) complexity I - Without Duplicate Entries
 80. Set Matrix Zeroes
 81. Meeting Rooms II
 
+### 28/11/2026
 
-93. Palindrome Partitioning
-94. Count Anagrams (Find All Anagrams in String)
+82. Palindrome Partitioning
+83. Count Anagrams (Find All Anagrams in String)
+84. Top K Frequent Elements
+85. Reverse Singly Linked List
+86. Swap Adjacent Elements of a Singly Linked List
+87. Longest Common Prefix
 
-Longest Common Prefix
+
 LRU Cache
 Design Hit Counter
-Top K Frequent Elements
 Time Based Key-Value Store
 Merge K Sorted Lists
 Median of Two Sorted Arrays
-Reverse Singly Linked List
-Swap Adjacent Elements of a Singly Linked List
