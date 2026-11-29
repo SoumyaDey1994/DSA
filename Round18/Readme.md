@@ -132,9 +132,13 @@
 86. Swap Adjacent Elements of a Singly Linked List
 87. Longest Common Prefix
 
+### 29/11/2026
 
-LRU Cache
-Design Hit Counter
+88. Design Hit Counter
+89. LRU Cache
+90. 3 Sum II - Use Binary Search to solve
+
+
 Time Based Key-Value Store
 Merge K Sorted Lists
 Median of Two Sorted Arrays
