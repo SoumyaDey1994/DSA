@@ -8,12 +8,15 @@
 4. Best Time to Buy Stock
 5. Longest Common Prefix
 
+### 02/12/2026
 
-Reverse Linked List	
-Valid Palindrome
+6. Valid Palindrome
+7. Longest Substring without Repeat
+8. Product Except Self	
+
+
 Group Anagrams
-Longest Substring
 Merge Intervals
 Rotate Array	
-Product Except Self	
 Maximum Sum Subarray
+Reverse Linked List	
