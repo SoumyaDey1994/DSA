@@ -22,6 +22,15 @@
 12. Maximum Sum Subarray
 13. No of Islands
 
+### 06/12/2026
+
+14. Spiral Matrix	
+15. Rotate Image
+16. Top K Frequent Elements	
+17. Kth Largest	Number
+18. 3Sum
+19. Subarray Sum Equals K
+20. Trapping Rain Water
 
 
 Reverse Linked List	
