@@ -26,11 +26,18 @@
 
 14. Spiral Matrix	
 15. Rotate Image
-16. Top K Frequent Elements	
+16. Top K Frequent Elements	- Heap
 17. Kth Largest	Number
 18. 3Sum
 19. Subarray Sum Equals K
 20. Trapping Rain Water
 
+### 07/12/2026
 
-Reverse Linked List	
+21. Reverse Linked List	
+22. Meeting Rooms II
+23. Longest Consecutive Sequence
+
+
+21. Top K Frequent Elements	- QuickSelect
+24. Word Ladder
