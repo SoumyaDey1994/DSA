@@ -62,3 +62,16 @@
 34. Number to Excel Column Title
 35. Find square-root using Binary Search
 
+### 24/12/2026
+
+36. Partition Equal Subset Sum
+37. Find All Permuattions
+38. Efficient Janitor Problem
+39. Find Trailing Zeros in Factorial
+
+
+23. Surrounded Regions
+32. Find Pow(base, exp) using Binary Search
+33. Max Consecutive Ones III
+34. Coin Change – Min Coins
+35. Tournament Winner
