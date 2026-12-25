@@ -74,7 +74,6 @@
 40. Surrounded Regions
 41. Coin Change – Min Coins
 42. Max Consecutive Ones III
-
-
-32. Find Pow(base, exp) using Binary Search
-35. Tournament Winner
+43. Find Pow(base, exp) using Binary Search
+44. Tournament Winner
+45. Jump Game I
