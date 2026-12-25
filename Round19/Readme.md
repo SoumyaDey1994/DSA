@@ -69,9 +69,12 @@
 38. Efficient Janitor Problem
 39. Find Trailing Zeros in Factorial
 
+### 25/12/2026
 
-23. Surrounded Regions
+40. Surrounded Regions
+41. Coin Change – Min Coins
+42. Max Consecutive Ones III
+
+
 32. Find Pow(base, exp) using Binary Search
-33. Max Consecutive Ones III
-34. Coin Change – Min Coins
 35. Tournament Winner
