@@ -77,3 +77,28 @@
 43. Find Pow(base, exp) using Binary Search
 44. Tournament Winner
 45. Jump Game I
+
+### 27/12/2026
+
+46. Climbing stairs - find no of ways to climb n stairs
+47. Next Permutation
+48. Subsets or combinations
+49. Intersection of Two Arrays II
+50. Isomorphic Strings
+51. Gas Station
+
+
+44. Pacific-atlantic water flow
+40. Capacity To Ship Packages Within D Days
+50. Array Chunking
+58. Prime Factors
+59. Find Frequency in Sorted Array
+60. Print 2D Array in Spiral Order
+61. Check Balanced Parenthesiss
+62. Dual Palindrome
+66. Count and Say
+68. Rotation Count in Sorted List
+69. Longest Increasing Subsequence
+73. Search Element in Rotated Sorted Array
+74. Sliding Window Maximum
+75. Clone Graph

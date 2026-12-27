@@ -22,23 +22,24 @@
  *      Explanation:
  */
 function findStartingPointOfTour(gas, cost) {
-    if(!gas || gas.length === 0) return;
-    if(!cost || cost.length === 0) return;
+  if (!gas || gas.length === 0) return;
+  if (!cost || cost.length === 0) return;
 
-    let startIndex = -1;
-    let currCost = 0, totalCost = 0;
+  let startIndex = -1;
+  let currCost = 0,
+    totalCost = 0;
 
-    for(let i=0; i<gas.length; i++) {
-        currCost = gas[i] - cost[i];
-        totalCost = totalCost + currCost;
+  for (let i = 0; i < gas.length; i++) {
+    currCost = gas[i] - cost[i];
+    totalCost = totalCost + currCost;
 
-        if(currCost < 0) {
-            startIndex = i+ 1;
-            currCost = 0;
-        }
+    if (currCost < 0) {
+      startIndex = i + 1;
+      currCost = 0;
     }
+  }
 
-    return totalCost >= 0 ? startIndex: -1;
+  return totalCost >= 0 ? startIndex : -1;
 }
 
 let gas = [1, 2, 3, 4, 5],
