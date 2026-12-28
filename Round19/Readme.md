@@ -87,17 +87,20 @@
 50. Isomorphic Strings
 51. Gas Station
 
+### 28/12/2026
 
-44. Pacific-atlantic water flow
-40. Capacity To Ship Packages Within D Days
-50. Array Chunking
-58. Prime Factors
-59. Find Frequency in Sorted Array
-60. Print 2D Array in Spiral Order
+52. Array Chunking
+53. Prime Factors
+54. Print 2D Array in Spiral Order
+55. Pacific-atlantic water flow
+56. Capacity To Ship Packages Within D Days
+57. Find Frequency in Sorted Array
+58. Rotation Count in Sorted List
+
+
 61. Check Balanced Parenthesiss
 62. Dual Palindrome
 66. Count and Say
-68. Rotation Count in Sorted List
 69. Longest Increasing Subsequence
 73. Search Element in Rotated Sorted Array
 74. Sliding Window Maximum
