@@ -97,11 +97,19 @@
 57. Find Frequency in Sorted Array
 58. Rotation Count in Sorted List
 
+### 29/12/2026
 
-61. Check Balanced Parenthesiss
-62. Dual Palindrome
-66. Count and Say
-69. Longest Increasing Subsequence
+59. Check Balanced Parenthesiss
+60. Count and Say
+61. Longest Increasing Subsequence
+
+
+88. Design Hit Counter
+89. LRU Cache
+91. Time Based Key-Value Store
+
 73. Search Element in Rotated Sorted Array
 74. Sliding Window Maximum
 75. Clone Graph
+62. Dual Palindrome
+
