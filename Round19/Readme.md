@@ -103,13 +103,20 @@
 60. Count and Say
 61. Longest Increasing Subsequence
 
-### 29/12/2026
+### 30/12/2026
 
 62. Search Element in Rotated Sorted Array
 63. Sliding Window Maximum
 64. LRU Cache
 65. Dual Palindrome
 
+### 31/12/2026
+
+66. Daily Temperatures
+67. Combination Sum - I
+68. House Robber (House Thief)
+69. Sorted Squared Array
+70. Find smallest deviation in a list
 
 
 
